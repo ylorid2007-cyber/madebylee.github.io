@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F8F9FA" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23111827'/%3E%3Ctext x='50' y='70' font-size='56' font-family='Arial,sans-serif' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ERL%3C/text%3E%3C/svg%3E" />
+  <title>Роман Ли — веб-разработчик | Сайты для бизнеса под ключ</title>
+  <meta name="description" content="Роман Ли — фриланс-веб-разработчик из Тулы. Создаю современные продающие сайты для малого бизнеса под ключ: дизайн, адаптив, формы заявок и оформление по 152-ФЗ. Работаю официально как самозанятый, выдаю чек НПД." />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ COOKIE NOTICE ============ -->
+  <div class="cookie" id="cookieBar" role="dialog" aria-live="polite" aria-label="Уведомление об использовании cookie">
+    <p class="cookie__text">
+      Сайт использует файлы cookie для корректной работы и удобства. Продолжая пользоваться сайтом, вы соглашаетесь с
+      <a href="#" data-modal-open="policy">Политикой обработки cookie</a>.
+    </p>
+    <button class="btn btn--ghost btn--sm" id="cookieAccept" type="button">Принять</button>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="brand" aria-label="Роман Ли — на главную">
+        <span class="brand__mark" aria-hidden="true">РЛ</span>
+        <span class="brand__text">Роман Ли <span class="brand__slash">//</span> WEB</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#portfolio" class="nav__link">Портфолио</a>
+        <a href="#pricing" class="nav__link">Услуги и цены</a>
+        <a href="#process" class="nav__link">Как я работаю</a>
+        <a href="#faq" class="nav__link">Частые вопросы</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="icon-link" href="https://t.me/Leemice" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M21.94 4.6 18.9 19.2c-.23 1.02-.84 1.27-1.7.79l-4.7-3.47-2.27 2.19c-.25.25-.46.46-.94.46l.33-4.78 8.7-7.86c.38-.34-.08-.53-.59-.19L6.98 13.1l-4.62-1.45c-1-.32-1.02-1 .21-1.49L20.66 3.1c.84-.31 1.57.19 1.28 1.5z"/>
+          </svg>
+        </a>
+        <a href="#contacts" class="btn btn--primary btn--sm header__cta">Обсудить проект</a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <span class="pill">
+            <span class="pill__dot" aria-hidden="true"></span>
+            Принимаю заказы • Запуск сайта от 3 дней
+          </span>
+          <h1 class="hero__title">
+            Создаю современные сайты для бизнеса, <span class="text-accent">которые приносят заявки</span>
+          </h1>
+          <p class="hero__subtitle">
+            Разработка продающих лендингов под ключ: от структуры и дизайна до адаптации под смартфоны,
+            подключения форм заявок и соблюдения 152-ФЗ. Работаю официально как самозанятый (выдаю чек).
+          </p>
+          <div class="hero__cta">
+            <a href="#portfolio" class="btn btn--primary btn--lg">Смотреть мои работы</a>
+            <a href="https://t.me/Leemice" target="_blank" rel="noopener" class="btn btn--outline btn--lg">Написать в Telegram</a>
+          </div>
+          <div class="hero__meta">
+            <span>Тула и вся Россия</span>
+            <span aria-hidden="true">•</span>
+            <span>Работаю удалённо</span>
+            <span aria-hidden="true">•</span>
+            <span>Отвечаю за 15 минут</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="browser">
+            <div class="browser__bar">
+              <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser__url">ваш-сайт.ru</span>
+              <span class="browser__lock" aria-hidden="true">🔒</span>
+            </div>
+            <div class="browser__body">
+              <div class="browser__skeleton" aria-hidden="true">
+                <span class="sk sk--title"></span>
+                <span class="sk sk--line"></span>
+                <span class="sk sk--line sk--short"></span>
+                <span class="sk sk--btns"><i></i><i></i></span>
+              </div>
+              <ul class="browser__stats">
+                <li>
+                  <span class="browser__stat-v">От 3 дней</span>
+                  <span class="browser__stat-k">срок запуска сайта под ключ</span>
+                </li>
+                <li>
+                  <span class="browser__stat-v">100%</span>
+                  <span class="browser__stat-k">адаптив под смартфоны и планшеты</span>
+                </li>
+                <li>
+                  <span class="browser__stat-v"><span class="tag tag--green">Чек НПД</span></span>
+                  <span class="browser__stat-k">для ИП, ООО и физлиц</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Портфолио</span>
+          <h2 class="section__title">Примеры моих работ</h2>
+          <p class="section__lead">Три реальных проекта, свёрстанных с нуля и запущенных в интернете. Откройте любой — сайт работает, кликайте и проверяйте.</p>
+        </div>
+
+        <div class="filter reveal" role="tablist" aria-label="Фильтр проектов">
+          <button class="filter__btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">Все проекты (3)</button>
+          <button class="filter__btn" type="button" role="tab" aria-selected="false" data-filter="auto">Авто и услуги</button>
+          <button class="filter__btn" type="button" role="tab" aria-selected="false" data-filter="beauty">Бьюти и здоровье</button>
+          <button class="filter__btn" type="button" role="tab" aria-selected="false" data-filter="build">Ремонт и стройка</button>
+        </div>
+
+        <div class="cards">
+          <article class="pcard reveal" data-cat="auto">
+            <div class="pcard__media">
+              <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80" alt="Тёмный премиум-лендинг студии автодетейлинга APEX DETAILING" loading="lazy" />
+              <span class="tag tag--dark pcard__cat">Авто и услуги</span>
+            </div>
+            <div class="pcard__body">
+              <h3 class="pcard__title">Студия автодетейлинга «APEX DETAILING»</h3>
+              <p class="pcard__desc">Тёмный премиум-стиль, интерактивный калькулятор стоимости по классу авто, галерея работ и Яндекс.Карта.</p>
+              <ul class="pcard__list">
+                <li>Калькулятор цены по классу автомобиля</li>
+                <li>6 карточек услуг с прайсом</li>
+                <li>Формы заявок с маской телефона</li>
+              </ul>
+              <div class="pcard__actions">
+                <a class="btn btn--primary" href="https://apex-detailing-tula.netlify.app" target="_blank" rel="noopener">Открыть живой сайт ↗</a>
+                <button class="btn btn--outline" type="button" data-modal-open="apex">Что сделано</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pcard reveal" data-cat="beauty">
+            <div class="pcard__media">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80" alt="Светлый минималистичный сайт студии косметологии и маникюра AURA" loading="lazy" />
+              <span class="tag tag--dark pcard__cat">Бьюти и здоровье</span>
+            </div>
+            <div class="pcard__body">
+              <h3 class="pcard__title">Студия косметологии и маникюра «AURA»</h3>
+              <p class="pcard__desc">Светлый минимализм, интерактивный прайс с мульти-выбором услуг и плавающей корзиной записи, карточки мастеров.</p>
+              <ul class="pcard__list">
+                <li>Прайс с мульти-выбором услуг</li>
+                <li>Плавающая корзина записи</li>
+                <li>Карточки мастеров и отзывы</li>
+              </ul>
+              <div class="pcard__actions">
+                <a class="btn btn--primary" href="https://aura-beauty-tula.netlify.app" target="_blank" rel="noopener">Открыть живой сайт ↗</a>
+                <button class="btn btn--outline" type="button" data-modal-open="aura">Что сделано</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pcard reveal" data-cat="build">
+            <div class="pcard__media">
+              <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80" alt="Строгий деловой сайт компании по ремонту квартир СТРОЙГРАД" loading="lazy" />
+              <span class="tag tag--dark pcard__cat">Ремонт и стройка</span>
+            </div>
+            <div class="pcard__body">
+              <h3 class="pcard__title">Ремонт квартир «СТРОЙГРАД»</h3>
+              <p class="pcard__desc">Строгий бизнес-стиль, 3-шаговый квиз расчёта сметы с ползунком площади, таблица тарифов и реализованные объекты.</p>
+              <ul class="pcard__list">
+                <li>3-шаговый квиз расчёта сметы</li>
+                <li>Слайдер площади и классы ремонта</li>
+                <li>Тарифы и кейсы объектов</li>
+              </ul>
+              <div class="pcard__actions">
+                <a class="btn btn--primary" href="https://stroygrad-remont-tula.netlify.app" target="_blank" rel="noopener">Открыть живой сайт ↗</a>
+                <button class="btn btn--outline" type="button" data-modal-open="stroygrad">Что сделано</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section section--alt" id="pricing">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Услуги и цены</span>
+          <h2 class="section__title">Прозрачные пакеты под ключ</h2>
+          <p class="section__lead">Фиксированная стоимость и понятные сроки. Никаких скрытых доплат — итог закрепляем в договорённости до старта.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="plan reveal">
+            <div class="plan__head">
+              <h3 class="plan__name">Сайт-визитка / Старт</h3>
+              <p class="plan__price">от 7 000 ₽<span> · 2–3 дня</span></p>
+              <p class="plan__desc">Лаконичный одностраничный сайт, чтобы заявить о себе в сети.</p>
+            </div>
+            <ul class="plan__list">
+              <li>Лаконичный одностраничный сайт</li>
+              <li>Адаптация под смартфоны</li>
+              <li>Кнопки мессенджеров (Telegram, WhatsApp)</li>
+              <li>Помощь с публикацией в сети</li>
+            </ul>
+            <button class="btn btn--outline btn--block" type="button" data-tariff="Сайт-визитка / Старт — от 7 000 ₽">Выбрать тариф</button>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Оптимальный выбор</span>
+            <div class="plan__head">
+              <h3 class="plan__name">Лендинг под ключ</h3>
+              <p class="plan__price">от 15 000 ₽<span> · 4–5 дней</span></p>
+              <p class="plan__desc">Полноценный продающий сайт с логикой захвата заявок.</p>
+            </div>
+            <ul class="plan__list">
+              <li>Полноценный продающий сайт (до 7 блоков)</li>
+              <li>Калькулятор или квиз для расчёта</li>
+              <li>Приём заявок на почту и в Telegram</li>
+              <li>Интерактивная Яндекс.Карта</li>
+              <li>Оформление по 152-ФЗ: согласия и политика</li>
+            </ul>
+            <button class="btn btn--primary btn--block" type="button" data-tariff="Лендинг под ключ — от 15 000 ₽">Выбрать тариф</button>
+          </article>
+
+          <article class="plan reveal">
+            <div class="plan__head">
+              <h3 class="plan__name">Редизайн и правки</h3>
+              <p class="plan__price">от 5 000 ₽<span> · 1–3 дня</span></p>
+              <p class="plan__desc">Обновление существующего сайта без переезда и потерь.</p>
+            </div>
+            <ul class="plan__list">
+              <li>Обновление дизайна старого сайта</li>
+              <li>Исправление мобильной версии</li>
+              <li>Добавление новых блоков и форм</li>
+              <li>Ускорение загрузки и мелкие правки</li>
+            </ul>
+            <button class="btn btn--outline btn--block" type="button" data-tariff="Редизайн и правки — от 5 000 ₽">Выбрать тариф</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS + FAQ ============ -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Как я работаю</span>
+          <h2 class="section__title">Понятный процесс из 4 шагов</h2>
+          <p class="section__lead">От первого сообщения до готового сайта — вы всегда знаете, на каком этапе проект.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3 class="step__title">Короткий бриф</h3>
+            <p class="step__text">15 минут в переписке или по телефону: сфера, задачи, примерный стиль и сроки.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3 class="step__title">Первый экран за 24 часа</h3>
+            <p class="step__text">Уже через сутки вы видите первый экран будущего сайта и утверждаете направление дизайна.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3 class="step__title">Сборка, адаптив и формы</h3>
+            <p class="step__text">Верстаю все блоки, настраиваю адаптив под смартфоны и подключаю приём заявок.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3 class="step__title">Запуск, передача прав и чек</h3>
+            <p class="step__text">Публикую сайт, передаю доступы и выдаю официальный чек НПД из приложения «Мой налог».</p>
+          </li>
+        </ol>
+
+        <div class="faq" id="faq">
+          <div class="section__head section__head--left reveal">
+            <span class="eyebrow">FAQ</span>
+            <h2 class="section__title">Частые вопросы</h2>
+          </div>
+
+          <div class="faq__list reveal">
+            <details class="acc">
+              <summary class="acc__q">Вы работаете официально? Будет ли чек для ИП/ООО?</summary>
+              <div class="acc__a"><p>Да. Я зарегистрирован как самозанятый (плательщик НПД) и по каждой оплате формирую официальный чек в приложении «Мой налог». Чек подходит для отчётности ИП, ООО и физических лиц.</p></div>
+            </details>
+
+            <details class="acc">
+              <summary class="acc__q">Что нужно от меня для начала работы?</summary>
+              <div class="acc__a"><p>Минимум: название и сфера бизнеса, контакты, логотип (если есть) и пара сайтов-примеров, которые вам нравятся. Тексты и структуру помогу составить сам — от вас нужны только факты о вашей компании.</p></div>
+            </details>
+
+            <details class="acc">
+              <summary class="acc__q">Сколько правок входит в стоимость?</summary>
+              <div class="acc__a"><p>На этапе дизайна мы согласуем макет, и в стоимость входят до трёх раундов правок по каждому блоку. Мелкие доработки после запуска в течение первой недели — бесплатно.</p></div>
+            </details>
+
+            <details class="acc">
+              <summary class="acc__q">Поможете ли купить домен и выложить сайт в интернет?</summary>
+              <div class="acc__a"><p>Конечно. Помогу подобрать и купить домен, настрою хостинг и выложу сайт в сеть под ключ. Вы получите рабочий адрес и все доступы к своему проекту.</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTS ============ -->
+    <section class="section section--alt" id="contacts">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Контакты</span>
+          <h2 class="section__title">Обсудить ваш проект</h2>
+          <p class="section__lead">Расскажите о задаче — предложу решение, сроки и точную стоимость. Обычно отвечаю быстрее, чем вы допьёте кофе.</p>
+        </div>
+
+        <div class="contacts">
+          <div class="contacts__info reveal">
+            <a class="clink" href="https://t.me/Leemice" target="_blank" rel="noopener">
+              <span class="clink__ic" aria-hidden="true">✈</span>
+              <span class="clink__t"><strong>Написать в Telegram</strong><small>@Leemice</small></span>
+            </a>
+            <a class="clink" href="https://wa.me/79534412038" target="_blank" rel="noopener">
+              <span class="clink__ic" aria-hidden="true">✆</span>
+              <span class="clink__t"><strong>Написать в WhatsApp</strong><small>+7 (953) 441-20-38</small></span>
+            </a>
+            <a class="clink" href="tel:+79534412038">
+              <span class="clink__ic" aria-hidden="true">☎</span>
+              <span class="clink__t"><strong>Позвонить</strong><small>+7 (953) 441-20-38</small></span>
+            </a>
+            <p class="contacts__note">Отвечаю в течение 15 минут с 09:00 до 21:00 (МСК). Работаю с клиентами по всей России удалённо.</p>
+          </div>
+
+          <form class="form reveal" id="briefForm" novalidate>
+            <div class="field">
+              <label for="fName">Ваше имя</label>
+              <input type="text" id="fName" name="name" placeholder="Например, Алексей" required />
+            </div>
+
+            <div class="field">
+              <label for="fContact">Телефон или Telegram</label>
+              <input type="text" id="fContact" name="contact" placeholder="+7 (___) ___-__-__ или @username" required />
+            </div>
+
+            <div class="field">
+              <label for="fTask">Задача или тариф</label>
+              <select id="fTask" name="task">
+                <option value="">Выберите задачу или тариф</option>
+                <option value="Сайт-визитка / Старт — от 7 000 ₽">Сайт-визитка / Старт — от 7 000 ₽</option>
+                <option value="Лендинг под ключ — от 15 000 ₽">Лендинг под ключ — от 15 000 ₽</option>
+                <option value="Редизайн и правки — от 5 000 ₽">Редизайн и правки — от 5 000 ₽</option>
+                <option value="Нужна консультация">Нужна консультация</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="fDesc">Коротко о проекте</label>
+              <textarea id="fDesc" name="description" rows="3" placeholder="Сфера бизнеса, что нужно сделать, желаемые сроки"></textarea>
+            </div>
+
+            <label class="consent">
+              <input type="checkbox" id="fConsent" name="consent" required />
+              <span class="opt__box" aria-hidden="true"></span>
+              <span class="consent__text">
+                Я согласен(на) на обработку персональных данных в соответствии с
+                <a href="#" data-modal-open="policy">Политикой конфиденциальности</a>
+                и Федеральным законом № 152-ФЗ от 27.07.2006.
+              </span>
+            </label>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--block">Отправить заявку</button>
+            <p class="form__note" id="formNote" hidden>Спасибо! Заявка отправлена — свяжусь с вами в течение 15 минут.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <span class="brand__text brand__text--footer">Роман Ли <span class="brand__slash">//</span> WEB</span>
+        <p class="footer__desc">Фриланс-разработка сайтов для малого бизнеса. Тула и вся Россия, удалённо. Современный код, честные сроки, живой результат.</p>
+        <div class="messengers">
+          <a href="https://t.me/Leemice" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://wa.me/79534412038" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="tel:+79534412038">Позвонить</a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Разделы сайта">
+        <h4 class="footer__title">Навигация</h4>
+        <ul class="footer__links">
+          <li><a href="#portfolio">Портфолио</a></li>
+          <li><a href="#pricing">Услуги и цены</a></li>
+          <li><a href="#process">Как я работаю</a></li>
+          <li><a href="#faq">Частые вопросы</a></li>
+          <li><a href="#contacts">Обсудить проект</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Проекты в сети</h4>
+        <ul class="footer__links">
+          <li><a href="https://apex-detailing-tula.netlify.app" target="_blank" rel="noopener">APEX DETAILING</a></li>
+          <li><a href="https://aura-beauty-tula.netlify.app" target="_blank" rel="noopener">AURA Studio</a></li>
+          <li><a href="https://stroygrad-remont-tula.netlify.app" target="_blank" rel="noopener">СТРОЙГРАД</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Статус и документы</h4>
+        <ul class="footer__links footer__links--plain">
+          <li>Самозанятый (плательщик НПД)</li>
+          <li>Чек из приложения «Мой налог»</li>
+          <li>ИНН: 710000000000</li>
+          <li><a href="#" data-modal-open="policy">Политика конфиденциальности</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__legal">
+      <p>© <span id="year">2026</span> Роман Ли. Все права защищены. Официальный чек из приложения «Мой налог» на каждую оплату.</p>
+      <p>Информация на сайте носит справочный характер и не является публичной офертой в соответствии со статьёй 437 Гражданского кодекса РФ. Итоговая стоимость и сроки обсуждаются индивидуально.</p>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL: PROJECT ============ -->
+  <div class="modal" id="modalProject" role="dialog" aria-modal="true" aria-labelledby="projectTitle" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog modal__dialog--wide">
+      <button class="modal__close" type="button" aria-label="Закрыть" data-modal-close>✕</button>
+      <span class="tag tag--soft" id="projectCat">Проект</span>
+      <h3 class="modal__title" id="projectTitle">Название проекта</h3>
+      <p class="modal__lead" id="projectLead">Описание проекта.</p>
+
+      <div class="modal__cols">
+        <div class="modal__col">
+          <h4 class="modal__h4">Технически</h4>
+          <ul class="modal__list" id="projectTech"></ul>
+        </div>
+        <div class="modal__col">
+          <h4 class="modal__h4">Для конверсии</h4>
+          <ul class="modal__list" id="projectConv"></ul>
+        </div>
+      </div>
+
+      <a class="btn btn--primary btn--block btn--lg" id="projectLink" href="#" target="_blank" rel="noopener">Открыть живой сайт ↗</a>
+    </div>
+  </div>
+
+  <!-- ============ MODAL: LEGAL ============ -->
+  <div class="modal" id="modalLegal" role="dialog" aria-modal="true" aria-labelledby="legalTitle" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog modal__dialog--wide">
+      <button class="modal__close" type="button" aria-label="Закрыть" data-modal-close>✕</button>
+      <h3 class="modal__title" id="legalTitle">Документ</h3>
+      <div class="modal__doc" id="legalBody"></div>
+    </div>
+  </div>
+
+  <!-- ============ TOAST ============ -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
